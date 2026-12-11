@@ -13,6 +13,8 @@ No production release is published yet. CI build artifacts, when available, are 
 
 </details>
 
+[![Architecture diagram of dikshant363/pdfcraft-android](https://gitdiagram.com/dikshant363/pdfcraft-android/diagram.png)](https://gitdiagram.com/dikshant363/pdfcraft-android?utm_source=readme&utm_medium=picture)
+
 ## What is included
 
 - Native Kotlin UI using Jetpack Compose and Material 3.
